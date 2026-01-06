@@ -39,8 +39,8 @@ Label | Sublabel | Preambles | Description
 [1P](research/1P.md)
 [1X](research/1X.md)
 [20](research/20.md) | | [POS](research/20/POS.md)
-21
-[22](research/22.md)
+[21](research/21.md) | | | Position reports with heading, altitude, weather, destination
+[22](research/22.md) | | | Position reports using DMS coordinate format
 23
 24
 25
@@ -102,7 +102,7 @@ Label | Sublabel | Preambles | Description
 4Q
 4R
 4S
-4T
+[4T](research/4T.md) | | | AGFSR - Aircraft status with OOOI timing
 4X
 4Y
 4Z
@@ -113,6 +113,7 @@ Label | Sublabel | Preambles | Description
 [5U](research/5U.md)
 5V
 5Y
+[5L](research/5L.md) | | | Route information with timing data
 [5Z](research/5Z.md) | | [/](research/5Z/forward-slash.md)
 [80](research/80.md)
 81
@@ -135,7 +136,7 @@ A0
 [A3](research/A3.md)
 [A4](research/A4.md)
 A6
-A9
+[A9](research/A9.md) | | | D-ATIS messages (weather, runway, approach)
 AA
 [B0](research/B0.md)
 [B1](research/B1.md)
@@ -173,7 +174,7 @@ QX
 [RB](research/RB.md)
 RF
 [SA](research/SA.md)
-SQ | | | Squitters / Transponder Pings
+[SQ](research/SQ.md) | | | ARINC squitter messages (position, frequency)
 VA
 X1
 
